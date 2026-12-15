@@ -352,7 +352,7 @@ ${FX_ANIM_CSS}
 @keyframes tl-up{0%{transform:translateY(100%);opacity:1}96%{transform:translateY(0);opacity:1}100%{transform:translateY(0);opacity:0}}@keyframes tl-dn{0%,41.9%{transform:translateY(-100%);opacity:0}42%{transform:translateY(-100%);opacity:1}94%{transform:translateY(0);opacity:1}100%{transform:translateY(60%);opacity:0}}@keyframes tl2-up{0%{transform:translateY(100%);opacity:1}96%{transform:translateY(calc(100% - var(--fp,100)*1%));opacity:1}100%{transform:translateY(calc(100% - var(--fp,100)*1%));opacity:0}}@keyframes tl2-dn{0%,41.9%{transform:translateY(calc(var(--fp,100)*-1%));opacity:0}42%{transform:translateY(calc(var(--fp,100)*-1%));opacity:1}94%{transform:translateY(0);opacity:1}100%{transform:translateY(60%);opacity:0}}
 .gl{display:none;position:absolute;left:0;right:0;bottom:0;height:0;overflow:hidden;z-index:2;pointer-events:none}[data-flow=up] .gl,[data-flow=down] .gl{display:block}[data-flow=up] .gl{--g1:var(--ov-g1,226,240,255);--g2:var(--ov-g2,175,213,255);--g3:var(--ov-g3,140,195,255)}[data-flow=down] .gl{--g1:var(--ov-g1,255,205,150);--g2:var(--ov-g2,255,80,40);--g3:var(--ov-g3,255,30,30)}.wv{display:none;position:absolute;top:0;bottom:0;left:0;width:34%;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(to right,#000 0,rgba(0,0,0,.55) 35%,transparent 100%);mask-image:linear-gradient(to right,#000 0,rgba(0,0,0,.55) 35%,transparent 100%)}.wv.r{left:auto;right:0;-webkit-mask-image:linear-gradient(to left,#000 0,rgba(0,0,0,.55) 35%,transparent 100%);mask-image:linear-gradient(to left,#000 0,rgba(0,0,0,.55) 35%,transparent 100%)}[data-flow=up] .wv,[data-flow=down] .wv{display:block}.wvi{position:absolute;left:0;right:0;top:0;height:calc(100% + ${ANIM.wave.period}px);background:repeating-linear-gradient(to bottom,rgba(var(--g3),0) 0,rgba(var(--g2),.6) ${ANIM.wave.period / 8}px,rgba(var(--g1),1) ${ANIM.wave.period / 4}px,rgba(var(--g2),.6) ${ANIM.wave.period * .375}px,rgba(var(--g3),0) ${ANIM.wave.period / 2}px,rgba(var(--g3),0) ${ANIM.wave.period}px)}[data-flow=up] .wvi{animation:wv-up ${ANIM.wave.sec}s linear infinite;animation-delay:calc(var(--ci,0)*-${ANIM.wave.stagger}s)}[data-flow=down] .wvi{animation:wv-dn ${ANIM.wave.sec}s linear infinite;animation-delay:calc(var(--ci,0)*-${ANIM.wave.stagger}s)}@keyframes wv-up{from{transform:translateY(0)}to{transform:translateY(-${ANIM.wave.period}px)}}@keyframes wv-dn{from{transform:translateY(-${ANIM.wave.period}px)}to{transform:translateY(0)}}
 .pv{display:none;position:absolute;top:0;bottom:0;left:0;width:${ANIM.pulse.width}%;overflow:hidden;pointer-events:none;background:linear-gradient(to right,rgba(var(--g2),.4) 0,rgba(var(--g3),.2) 28%,rgba(var(--g3),.08) 60%,rgba(var(--g3),0) 100%)}.pv.r{left:auto;right:0;background:linear-gradient(to left,rgba(var(--g2),.4) 0,rgba(var(--g3),.2) 28%,rgba(var(--g3),.08) 60%,rgba(var(--g3),0) 100%)}[data-flow=up] .pv,[data-flow=down] .pv{display:block}.pv::before{content:'';position:absolute;top:0;bottom:0;left:0;width:2px;background:rgba(var(--g1),.9);box-shadow:0 0 12px 2px rgba(var(--g2),.6);opacity:.45}.pv.r::before{left:auto;right:0}.pvi{position:absolute;inset:0;transform-origin:0 50%;opacity:0;background:linear-gradient(to right,rgba(var(--g2),.85) 0,rgba(var(--g3),.58) 18%,rgba(var(--g3),.22) 38%,rgba(var(--g3),.1) 60%,rgba(var(--g3),.03) 82%,rgba(var(--g3),0) 100%)}.pt{display:none;position:absolute;left:0;right:0;top:0;height:clamp(12px,5%,30px);pointer-events:none;opacity:0;background:linear-gradient(to bottom,rgba(var(--g1),.85) 0,rgba(var(--g2),.5) 28%,rgba(var(--g3),.18) 62%,rgba(var(--g3),0) 100%);-webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.45) 0,#000 50%,rgba(0,0,0,.45) 100%);mask-image:linear-gradient(to right,rgba(0,0,0,.45) 0,#000 50%,rgba(0,0,0,.45) 100%)}.pt::before{content:'';position:absolute;left:0;right:0;top:0;height:2px;background:rgba(var(--g1),1);box-shadow:0 0 8px 2px rgba(var(--g2),.8)}[data-flow=up] .pt,[data-flow=down] .pt{display:block}.pv.r .pvi{transform-origin:100% 50%;background:linear-gradient(to left,rgba(var(--g2),.85) 0,rgba(var(--g3),.58) 18%,rgba(var(--g3),.22) 38%,rgba(var(--g3),.1) 60%,rgba(var(--g3),.03) 82%,rgba(var(--g3),0) 100%)}@keyframes pv-up{0%{transform:scaleX(.3);opacity:0;animation-timing-function:cubic-bezier(.45,0,.85,.5)}96%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}@keyframes pv-dn{0%{transform:scaleX(1);opacity:0;animation-timing-function:cubic-bezier(.45,0,.85,.5)}42%{transform:scaleX(.8);opacity:1;animation-timing-function:cubic-bezier(.15,.6,.4,1)}100%{transform:scaleX(.3);opacity:0}}@keyframes pv-edge-up{0%{opacity:.45}96%{opacity:.95}100%{opacity:.45}}@keyframes pv-edge-dn{0%{opacity:.45}42%{opacity:.95}100%{opacity:.45}}@keyframes pt-up{0%{opacity:.35;animation-timing-function:cubic-bezier(.45,0,.85,.5)}96%{opacity:1}100%{opacity:.35}}@keyframes pt-dn{0%{opacity:.35;animation-timing-function:cubic-bezier(.45,0,.85,.5)}42%{opacity:1;animation-timing-function:cubic-bezier(.15,.6,.4,1)}100%{opacity:.35}}.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
-.soc,.diff,.bat,.sync{position:absolute;left:50%;transform:translate(-50%,-50%);z-index:3}.soc,.diff{font-weight:700;color:#fff;text-align:center;box-sizing:border-box}.soc{top:49%;width:94%;text-shadow:0 0 6px #000;white-space:nowrap;font-size:min(clamp(7px,calc(var(--bcc-fs)*1px + 1.2*var(--u)),18px),calc(var(--bcc-cellh)*.085));line-height:1}.diff{top:57%;width:90%;max-width:90%;text-shadow:0 0 3px #000;white-space:normal;font-size:min(clamp(6px,calc(var(--bcc-fs)*.7px + .6*var(--u)),14px),calc(var(--bcc-cellh)*.06));line-height:1}.bat{top:36%;filter:drop-shadow(0 0 6px #000);--mdc-icon-size:min(calc(var(--bcc-fs)*2.8px + 1.6*var(--u)),calc(var(--bcc-cellh)*.15))}.sync{top:66%;color:#dfeeff;filter:drop-shadow(0 0 16px #000);display:none;--mdc-icon-size:min(calc(var(--bcc-fs)*2.5px + 1.2*var(--u)),calc(var(--bcc-cellh)*.13))}.hl{position:absolute;inset:0;border-radius:1px;pointer-events:none;z-index:2;box-sizing:border-box;display:none}.d3 .hl{border-radius:2px;top:var(--frame);bottom:var(--frame);left:var(--side);right:var(--side);z-index:2}.low>.hl,.high>.hl{display:block;border:4px solid}.compact .low>.hl,.compact .high>.hl{border-width:2px}.low>.hl{border-color:#ff6666 #ff7f7f #cc1a1a #e60000}.high>.hl{border-color:#99d1ff #66b3ff #0066dd #3385ff}.d3 .w{overflow:visible;padding-block:var(--frame);padding-inline:var(--side);background:linear-gradient(180deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,0) 38%,rgba(0,0,0,0) 62%,rgba(0,0,0,.2) 100%),linear-gradient(88deg,#404247 0%,#c9cbce 7%,#dcdee0 10%,#b3b5b9 16%,#93959a 23%,#e4e6e8 30%,#f0f1f2 37%,#b0b2b6 45%,#82848a 56%,#f1f2f3 68%,#62646a 78%,#4c4e54 86%,#f3f4f5 94%,#404247 100%);box-shadow:0 0 0 1px rgba(0,0,0,.28),inset 0 1px 1px rgba(255,255,255,.3),inset 0 -2px 3px rgba(255,255,255,.18),inset 1px 0 1px rgba(255,255,255,.15),inset -1px 0 2px rgba(255,255,255,.16)}.d3 .w::after{content:'';position:absolute;inset:calc(var(--frame) - 2px) max(0px,calc(var(--side) - 2px));box-sizing:border-box;border:2px solid;border-color:#d8dadd #e4e5e7 #2c2e33 #6a6c72;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.3);pointer-events:none;z-index:1}.d3 .w::before{content:'';position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:20%;height:clamp(2px,1.2cqw,5px);box-sizing:border-box;background:linear-gradient(180deg,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 40%,rgba(0,0,0,0) 65%,rgba(0,0,0,.35) 100%),linear-gradient(95deg,#34363a 0%,#767880 8%,#b3b5ba 20%,#d8dadd 30%,#a9abaf 42%,#75777b 60%,#575960 80%,#3c3e42 92%,#2c2d31 100%);border:1px solid rgba(255,255,255,.28);border-radius:1px;box-shadow:inset 0 1px 1px rgba(255,255,255,.5),inset 0 -1px 1px rgba(0,0,0,.4);z-index:2;pointer-events:none}.flat .w{padding:3px}.flat .w::after{content:'';position:absolute;inset:0;box-sizing:border-box;border:2px solid #aeb1b4;border-radius:4px;pointer-events:none;z-index:2;box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 1px 0 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(0,0,0,.28),inset -1px 0 0 rgba(0,0,0,.2),0 1px 2px rgba(0,0,0,.2)}
+.soc,.diff,.bat,.sync{position:absolute;left:50%;transform:translate(-50%,-50%);z-index:3}.soc,.diff{font-weight:700;color:#fff;text-align:center;box-sizing:border-box}.soc{top:49%;width:94%;text-shadow:0 0 6px #000;white-space:nowrap;font-size:min(clamp(7px,calc(var(--bcc-fs)*1px + 1.2*var(--u)),18px),calc(var(--bcc-cellh)*.085));line-height:1}.diff{top:57%;width:90%;max-width:90%;text-shadow:0 0 3px #000;white-space:normal;font-size:min(clamp(6px,calc(var(--bcc-fs)*.7px + .6*var(--u)),14px),calc(var(--bcc-cellh)*.06));line-height:1}.bat{top:36%;filter:drop-shadow(0 0 6px #000);--mdc-icon-size:min(calc(var(--bcc-fs)*2.8px + 1.6*var(--u)),calc(var(--bcc-cellh)*.15))}.sync{top:66%;color:#dfeeff;filter:drop-shadow(0 0 16px #000);display:none;--mdc-icon-size:min(calc(var(--bcc-fs)*2.5px + 1.2*var(--u)),calc(var(--bcc-cellh)*.13))}.hl{position:absolute;inset:0;border-radius:1px;pointer-events:none;z-index:2;box-sizing:border-box;display:none}.d3 .hl{border-radius:2px;top:var(--frame);bottom:var(--frame);left:var(--side);right:var(--side);z-index:2}.low>.hl,.high>.hl{display:block;border:4px solid}.compact .low>.hl,.compact .high>.hl{border-width:2px}.low>.hl{border-color:#ff6666 #ff7f7f #cc1a1a #e60000}.high>.hl{border-color:#99d1ff #66b3ff #0066dd #3385ff}.bal-mask>.hl{display:block;border:3px solid #2997ff;box-shadow:0 0 12px 2px rgba(0,136,255,.85),inset 0 0 14px rgba(41,151,255,.75);animation:bm-pulse 1.4s ease-in-out infinite alternate}.compact .bal-mask>.hl{border-width:2px}@keyframes bm-pulse{0%{border-color:#1e88e5;box-shadow:0 0 6px 1px rgba(0,136,255,.45),inset 0 0 6px rgba(41,151,255,.35)}100%{border-color:#82caff;box-shadow:0 0 16px 3px rgba(0,162,255,.95),inset 0 0 18px rgba(100,190,255,.85)}}.d3 .w{overflow:visible;padding-block:var(--frame);padding-inline:var(--side);background:linear-gradient(180deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,0) 38%,rgba(0,0,0,0) 62%,rgba(0,0,0,.2) 100%),linear-gradient(88deg,#404247 0%,#c9cbce 7%,#dcdee0 10%,#b3b5b9 16%,#93959a 23%,#e4e6e8 30%,#f0f1f2 37%,#b0b2b6 45%,#82848a 56%,#f1f2f3 68%,#62646a 78%,#4c4e54 86%,#f3f4f5 94%,#404247 100%);box-shadow:0 0 0 1px rgba(0,0,0,.28),inset 0 1px 1px rgba(255,255,255,.3),inset 0 -2px 3px rgba(255,255,255,.18),inset 1px 0 1px rgba(255,255,255,.15),inset -1px 0 2px rgba(255,255,255,.16)}.d3 .w::after{content:'';position:absolute;inset:calc(var(--frame) - 2px) max(0px,calc(var(--side) - 2px));box-sizing:border-box;border:2px solid;border-color:#d8dadd #e4e5e7 #2c2e33 #6a6c72;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.55),0 0 0 1px rgba(0,0,0,.3);pointer-events:none;z-index:1}.d3 .w::before{content:'';position:absolute;top:-5px;left:50%;transform:translateX(-50%);width:20%;height:clamp(2px,1.2cqw,5px);box-sizing:border-box;background:linear-gradient(180deg,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 40%,rgba(0,0,0,0) 65%,rgba(0,0,0,.35) 100%),linear-gradient(95deg,#34363a 0%,#767880 8%,#b3b5ba 20%,#d8dadd 30%,#a9abaf 42%,#75777b 60%,#575960 80%,#3c3e42 92%,#2c2d31 100%);border:1px solid rgba(255,255,255,.28);border-radius:1px;box-shadow:inset 0 1px 1px rgba(255,255,255,.5),inset 0 -1px 1px rgba(0,0,0,.4);z-index:2;pointer-events:none}.flat .w{padding:3px}.flat .w::after{content:'';position:absolute;inset:0;box-sizing:border-box;border:2px solid #aeb1b4;border-radius:4px;pointer-events:none;z-index:2;box-shadow:inset 0 1px 0 rgba(255,255,255,.42),inset 1px 0 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(0,0,0,.28),inset -1px 0 0 rgba(0,0,0,.2),0 1px 2px rgba(0,0,0,.2)}
 .bf .content{gap:18px}.flat.bf .content{gap:15px}.bfx{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:3;opacity:0;visibility:hidden;transform:translateZ(0);transition:opacity 1s ease,visibility 0s linear 1s}.bfx.on{opacity:1;visibility:visible;transition:opacity 1s ease,visibility 0s}.bf .bar::before,[data-flow] .bar::before{mix-blend-mode:normal}.row .w.solo{flex:0 0 auto;width:min(100%,var(--bcc-bw,120px));margin-inline:auto}.d3 .w.solo{--side:clamp(3px,min(calc(var(--bcc-bw,120px)*.1),11cqw),40px);--frame:clamp(7px,max(2.2cqw,calc(var(--bcc-cellh,340px)*.032)),36px);--pole:clamp(3px,min(calc(var(--bcc-bw,120px)*.045),3.5cqw),18px)}.d3 .w.solo::before{top:calc(var(--pole)*-1);height:var(--pole);border-radius:calc(var(--pole)*.2)}.d3 .content:has(.w.solo){padding-top:max(8px,calc(var(--bcc-bw,120px)*.045 + 2px))}.w.solo{--sfs:min(calc(clamp(7px,calc(var(--bcc-fs)*1px + 1.2*var(--u)),18px)*var(--bcc-bs,1)),calc(var(--bcc-bw,120px)*.3),calc(var(--bcc-cellh)*.085))}.w.solo .soc{font-size:var(--sfs)}.w.solo .diff{font-size:calc(var(--sfs)*.55);white-space:pre-line;line-height:1.15;top:59%}.w.solo .bat{--mdc-icon-size:min(calc((var(--bcc-fs)*2.8px + 1.6*var(--u))*var(--bcc-bs,1)),calc(var(--bcc-bw,120px)*.4),calc(var(--bcc-cellh)*.15))}.w.solo .sync{top:73%;--mdc-icon-size:min(calc((var(--bcc-fs)*2.5px + 1.2*var(--u))*var(--bcc-bs,1)),calc(var(--bcc-bw,120px)*.35),calc(var(--bcc-cellh)*.13))}.w.solo .lab.tk{font-size:min(calc((var(--bcc-fs)*1.2px + .5*var(--u))*(1 + (var(--bcc-bs,1) - 1)*.25)),var(--bcc-labmax,999px))}.sync{animation:bf-spin 6s linear infinite}@keyframes bf-spin{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(-360deg)}}.spark{position:absolute;inset:0;pointer-events:none;z-index:1;mix-blend-mode:screen;box-shadow:inset 0 0 16px 2px rgba(var(--spk),.45);background:radial-gradient(ellipse 70% 100% at 50% 100%,rgba(var(--spk),.4),transparent 70%),repeating-linear-gradient(90deg,transparent 0 7px,rgba(var(--spk),.2) 7px 8px),repeating-linear-gradient(0deg,transparent 0 10px,rgba(var(--spk),.12) 10px 11px);animation:bf-shimmer 2.6s ease-in-out infinite alternate}@keyframes bf-shimmer{from{opacity:.5;filter:brightness(1)}to{opacity:1;filter:brightness(1.5)}}.lab.tk{text-align:left;padding-left:5px}@container (max-width:600px){.content{--side:max(2px,min(1.2cqw,6px));--frame:clamp(7px,2.2cqw,28px)}}@container (max-width:400px){.content{--side:2px;--frame:clamp(6px,2cqw,24px)}}`);
 /* One constructed stylesheet is shared by all cards (falls back to a <style> per card on old browsers) */
 const SHEET = typeof CSSStyleSheet !== 'undefined' && 'replaceSync' in CSSStyleSheet.prototype ? new CSSStyleSheet() : null;
@@ -551,14 +551,17 @@ class BatteryCellsCard extends HTMLElement {
   _drawBf() {
     const g = this._bf, st = this._bfSt, el = this._bfEls;
     if (!g || !el) return;
-    const S = g.cells[st.high - 1], D = g.cells[st.low - 1], on = !!(this._bfOk && st.on && S && D && S !== D && S.row >= 0 && D.row >= 0);
+    const D = g.cells[st.low - 1];
+    const srcNums = (st.sources && st.sources.length ? st.sources : [st.high]).filter(n => n && n !== st.low);
+    const srcs = srcNums.map(n => g.cells[n - 1]).filter(S => S && S.row >= 0);
+    const on = !!(this._bfOk && st.on && D && D.row >= 0 && srcs.length > 0);
     if (!on) {
       el.g.classList.remove('on'); this._bfShown = false;
       this._bfFadeEnd = performance.now() + 1100;
       clearTimeout(this._bfT); this._bfT = 0;
       return;
     }
-    const key = `${st.high}|${st.low}`;
+    const key = `${srcNums.join(',')}|${st.low}`;
     if (key !== this._bfKey) {
       if (this._bfShown && this._bfKey) {
         el.g.classList.remove('on'); this._bfShown = false;
@@ -569,18 +572,22 @@ class BatteryCellsCard extends HTMLElement {
       }
       if (this._bfT) return;
       this._bfKey = key;
-      const tOff = (g.d3 ? 11.5 : 8.5) + g.w / 2, yb = g.rows[S.row].bottom + 3 + g.w / 2, yt = g.rows[D.row].top - tOff, ye = D.top - (g.d3 ? 5 : 3.5);
-      let pts;
-      if (S.row === D.row) {
-        const dir = D.x > S.x ? 1 : -1, N = g.cells[S.i + dir];
-        const gx = N && N.row === S.row ? (dir > 0 ? (S.right + N.left) / 2 : (N.right + S.left) / 2) : g.xr;
-        pts = [[S.x, S.sy], [S.x, yb], [gx, yb], [gx, yt], [D.x, yt], [D.x, ye]];
-      } else if (D.row === S.row + 1) pts = [[S.x, S.sy], [S.x, yt], [D.x, yt], [D.x, ye]];
-      else pts = [[S.x, S.sy], [S.x, yb], [g.xr, yb], [g.xr, yt], [D.x, yt], [D.x, ye]];
+      const tOff = (g.d3 ? 11.5 : 8.5) + g.w / 2, yt = g.rows[D.row].top - tOff, ye = D.top - (g.d3 ? 5 : 3.5);
+      const dPaths = srcs.map(S => {
+        const yb = g.rows[S.row].bottom + 3 + g.w / 2;
+        let pts;
+        if (S.row === D.row) {
+          const dir = D.x > S.x ? 1 : -1, N = g.cells[S.i + dir];
+          const gx = N && N.row === S.row ? (dir > 0 ? (S.right + N.left) / 2 : (N.right + S.left) / 2) : g.xr;
+          pts = [[S.x, S.sy], [S.x, yb], [gx, yb], [gx, yt], [D.x, yt], [D.x, ye]];
+        } else if (D.row === S.row + 1) pts = [[S.x, S.sy], [S.x, yt], [D.x, yt], [D.x, ye]];
+        else pts = [[S.x, S.sy], [S.x, yb], [g.xr, yb], [g.xr, yt], [D.x, yt], [D.x, ye]];
+        return roundPath(pts, g.w + 1);
+      });
       const pw = Math.max(8, (D.right - D.left) * .2), ph = g.d3 ? Math.min(5, Math.max(2, g.cw * .012)) : 3;
       this._bfG = {
-        path: new Path2D(roundPath(pts, g.w + 1)), w: g.w,
-        sx: S.x, sy: S.sy, dx: D.x, dy: ye,
+        path: new Path2D(dPaths.join(' ')), w: g.w,
+        srcs: srcs.map(S => ({ x: S.x, y: S.sy })), dx: D.x, dy: ye,
         pole: { x: D.x - pw / 2, y: g.d3 ? D.top - 5 : D.top - 3.5, w: pw, h: ph }
       };
     }
@@ -635,13 +642,14 @@ class BatteryCellsCard extends HTMLElement {
     ctx.globalAlpha = .65 - .35 * Math.cos(TAU * (tm + T / 2) / T);
     ctx.fillStyle = c['--ov-pf']; ctx.strokeStyle = c['--ov-ps']; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.rect(p.x, p.y, p.w, p.h); ctx.fill(); ctx.stroke();
-    [[geo.sx, geo.sy, 0], [geo.dx, geo.dy, T / 2]].forEach(([x, y, off]) => {
+    const ptsAll = [...(geo.srcs || []).map(s => [s.x, s.y, 0]), [geo.dx, geo.dy, T / 2]];
+    ptsAll.forEach(([x, y, off]) => {
       const q = ((tm + off) % T) / T, sc = .3 + 1.2 * q;
       ctx.globalAlpha = .95 * (1 - q); ctx.strokeStyle = c['--ov-bs']; ctx.lineWidth = 1.2 * sc;
       ctx.beginPath(); ctx.arc(x, y, 5 * sc, 0, TAU); ctx.stroke();
     });
     ctx.globalAlpha = 1; ctx.fillStyle = '#fff';
-    [[geo.sx, geo.sy], [geo.dx, geo.dy]].forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 1.8, 0, TAU); ctx.fill(); });
+    ptsAll.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 1.8, 0, TAU); ctx.fill(); });
   }
 
   _env() {
@@ -783,7 +791,7 @@ class BatteryCellsCard extends HTMLElement {
       + (c.show_balance_flow ? BF_CANVAS : '');
 
     const all = s => [...r.querySelectorAll(s)], one = (el, s) => el.querySelector(s);
-    this._cells = all('.cell').map(el => ({ el, ov: one(el, '.ov'), num: one(el, '.num'), unit: one(el, '.unit'), gl: one(el, '.gl'), ag: one(el, '.ag'), tg: one(el, '.tg'), tb: one(el, '.tb'), entity: el.dataset.e, fk: '', cls: '' }));
+    this._cells = all('.cell').map(el => ({ el, ov: one(el, '.ov'), num: one(el, '.num'), unit: one(el, '.unit'), gl: one(el, '.gl'), ag: one(el, '.ag'), tg: one(el, '.tg'), tb: one(el, '.tb'), entity: el.dataset.e, fk: '', cls: '', bm: '' }));
     this._extras = all('.xi').map((el, i) => ({ icon: one(el, 'ha-state-icon'), v: one(el, '.xv'), u: one(el, '.xu'), entity: extra[i]?.entity, cfgIcon: extra[i]?.icon || '', st: undefined, done: false }));
     this._soc = all('.soc'); this._diff = all('.diff'); this._bat = all('.bat'); this._sync = all('.sync');
     /* Battery mode: the legend itself is the filled bar (overlay + animation layers driven by the SOC) */
@@ -896,9 +904,21 @@ class BatteryCellsCard extends HTMLElement {
     let low = null, high = null;
     if (c.auto_detect_low_high) { if (maxV > minV) { low = minI; high = maxI; } }
     else { low = idx(c.pack_cell_low); high = idx(c.pack_cell_high); }
+    const balSt = c.balance_sensor ? S[c.balance_sensor] : null;
+    const balCells = new Set();
+    if (balSt && String(balSt.state).toLowerCase() === 'on') {
+      const mask = String(balSt.attributes?.cells ?? '').trim();
+      if (mask.length > 0 && [...mask].every(ch => ch === '0' || ch === '1')) {
+        for (let k = 0; k < mask.length; k++) {
+          if (mask[mask.length - 1 - k] === '1') balCells.add(k + 1);
+        }
+      }
+    }
     this._cells.forEach((cell, i) => {
       const cls = i + 1 === low ? 'low' : i + 1 === high ? 'high' : '';
       if (cell.cls !== cls) { cell.cls = cls; cell.el.classList.remove('low', 'high'); if (cls) cell.el.classList.add(cls); }
+      const bm = balCells.has(i + 1) ? 'bal-mask' : '';
+      if (cell.bm !== bm) { cell.bm = bm; cell.el.classList.toggle('bal-mask', !!bm); }
     });
 
     /* Cell spread: delta sensor if available, otherwise min/max of the cells */
@@ -912,7 +932,9 @@ class BatteryCellsCard extends HTMLElement {
     this._sync.forEach(el => { if (el.style.display !== display) el.style.display = display; });
 
     if (c.show_balance_flow) {
-      this._bfSt = { on: !!balancing && low != null && high != null && low !== high, low: low || 0, high: high || 0, ratio: clamp(spread / ANIM.flow.fullMv, .15, 1, .15) };
+      const maskSources = [...balCells].filter(n => n !== low);
+      const hasFlow = maskSources.length > 0 ? low != null : (low != null && high != null && low !== high);
+      this._bfSt = { on: !!balancing && hasFlow, low: low || 0, high: high || 0, sources: maskSources, ratio: clamp(spread / ANIM.flow.fullMv, .15, 1, .15) };
       this._drawBf();
     }
   }
