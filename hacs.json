@@ -1,5 +1,5 @@
 {
-  "name": "Battery Cells Card - BMS Visualization",
+  "name": "Battery Cells Card (Bitmask Fork)",
   "render_readme": true,
   "content_in_root": true,
   "filename": "battery-cells-card.js"
