@@ -1,6 +1,8 @@
 > **⚡ Bitmask Fork (`RonStay/battery-cell-card`)**  
 > A fork of the original [jinx-22/battery-cell-card](https://github.com) that adds support for an **active balancer bitmask** (for JK-BMS, Daly, SmartBMS, etc.).
 
+![Bitmask Balancing Preview](preview-bitmask.png)
+
 ### ✨ Features added in this fork
 * **Balancer bitmask reading:** When the entity specified in `balance_sensor` is in the `on` state, the card automatically reads its `cells` attribute (a string such as `0010101010`, where the rightmost character corresponds to the first cell).
 * **Pulsing blue highlight:** Any cell with a bit value of `1` is highlighted with a blue glow.
