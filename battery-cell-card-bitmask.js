@@ -1,9 +1,10 @@
 /**
- * Battery Cells Card – Home Assistant Lovelace card for BMS cell voltages
+ * Battery Cells Card (Bitmask Fork) – Home Assistant Lovelace card for BMS cell voltages
  * (LiFePO4, NMC/NCM, lead-acid, custom scale).
+ * Modified by RonStay (2026): added balancer bitmask support and multi-cell flow lines.
  */
-const VERSION = '0.9.6';
-console.info(`%c 🔋 Battery Cells Card %c v${VERSION} `, 'background:linear-gradient(90deg,#f00 0%,#f00 2.5%,#ffa500 2.5%,#ffa500 5%,#ff0 5%,#ff0 7.5%,#0e0 7.5%,#0e0 100%);color:#000;font-weight:bold;padding:6px 12px;border-radius:4px;', 'color:#2e7d32;padding:4px 8px;');
+const VERSION = '0.9.6-bitmask.1';
+console.info(`%c 🔋 Battery Cells Card (Bitmask Fork) %c v${VERSION} `, 'background:linear-gradient(90deg,#f00 0%,#f00 2.5%,#ffa500 2.5%,#ffa500 5%,#ff0 5%,#ff0 7.5%,#0e0 7.5%,#0e0 100%);color:#000;font-weight:bold;padding:6px 12px;border-radius:4px;', 'color:#1565c0;font-weight:bold;padding:4px 8px;');
 
 /* ── Constants ── */
 const PRESETS = {
