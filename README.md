@@ -11,7 +11,7 @@
 #### Example YAML configuration
 ```yaml
 type: custom:battery-cells-card
-balance_sensor: binary_sensor.samokat_x_black_balansir # must contain a 'cells' attribute, e.g., "0010101010"
+balance_sensor: binary_sensor.x_black_balansir # must contain a 'cells' attribute, e.g., "0010101010"
 show_balance_flow: true
 ```
 
