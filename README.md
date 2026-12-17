@@ -32,6 +32,7 @@
 
 ---
 
+
 ## ⚙️ Card Configuration Example
 
 ```yaml
@@ -46,17 +47,17 @@ flow_tip: tip3
 flow_bar: bar2
 flow_glow: wave
 flow_speed_mode: auto
-soc_entity: sensor.x_black_battery
-watt_entity: sensor.samokat_x_black_power
-balance_sensor: binary_sensor.samokat_x_black_balansir # must contain attribute cells: "0010101010"
-cell_diff_sensor: sensor.samokat_x_black_napriazhenie_na_delta_iacheike
+soc_entity: sensor.battery
+watt_entity: sensor.power
+balance_sensor: binary_sensor.balanser # must contain attribute cells: "0010101010"
+cell_diff_sensor: sensor.delta
 auto_detect_low_high: true
 battery_type: nmc
 cells:
   - name: 1
-    entity: sensor.x_black_cell_voltage_0
+    entity: sensor.cell_voltage_0
   - name: 2
-    entity: sensor.x_black_cell_voltage_1
+    entity: sensor.cell_voltage_1
   # ... add remaining cells in order from 1 to N
 ```
 
