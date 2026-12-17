@@ -1,9 +1,5 @@
 # 🔋 Battery Cells Card (Bitmask Fork)
 
-[![HACS Custom](https://shields.io)](https://github.com)
-[![GitHub Release](https://shields.io)](https://github.com)
-[![License](https://shields.io)](LICENSE)
-
 > A fork of [jinx-22/battery-cell-card](https://github.com) that adds **active balancer bitmask support** (for JK-BMS, Daly, JBD/SmartBMS, ESPHome, etc.) and **multi-cell energy flow animations**.
 
 ![Bitmask Balancing Preview](preview-bitmask.png)
