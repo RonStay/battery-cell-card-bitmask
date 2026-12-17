@@ -109,8 +109,3 @@ template:
             {% endfor %}
             {{ ns.bits }}
 ```
-
----
-
-## 📖 Original Documentation
-
