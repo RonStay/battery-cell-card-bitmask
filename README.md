@@ -20,7 +20,7 @@
 1. Open **HACS** in Home Assistant → click the **three dots** (top right) → **Custom repositories**.
 2. Paste the repository URL:
    ```text
-   https://github.com
+   [https://github.com](https://github.com/RonStay/battery-cell-card-bitmask)
    ```
 3. Select **Dashboard** as the category and click **Add**.
 4. Find **Battery Cells Card (Bitmask Fork)** in HACS and click **Download**.
