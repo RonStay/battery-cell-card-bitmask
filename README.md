@@ -29,7 +29,7 @@
 ---
 
 
-## ⚙️ Card Configuration Example
+## ⚙️ Example configuration of a 10-cell map
 
 ```yaml
 type: custom:battery-cells-card-bitmask
@@ -45,7 +45,7 @@ flow_glow: wave
 flow_speed_mode: auto
 soc_entity: sensor.battery
 watt_entity: sensor.power
-balance_sensor: binary_sensor.balanser # must contain attribute cells: "0010101010"
+balance_sensor: binary_sensor.balancer # must contain attribute cells: "0010101010"
 cell_diff_sensor: sensor.delta
 auto_detect_low_high: true
 battery_type: nmc
@@ -83,7 +83,7 @@ template:
         state: "{{ states('sensor.bms_balance_bitmask_int') | int(0) > 0 }}"
         attributes:
           cells: >-
-            {% set num_cells = 10 %}
+            {% set num_cells = 10 %} // Here we specify how many cells the battery has.
             {% set val = states('sensor.bms_balance_bitmask_int') | int(0) %}
             {% set ns = namespace(bits='') %}
             {% for i in range(num_cells - 1, -1, -1) %}
@@ -101,7 +101,7 @@ template:
         state: "{{ states('sensor.bms_balancing_cells') not in ['unknown', 'unavailable', 'none', 'None', ''] }}"
         attributes:
           cells: >-
-            {% set num_cells = 10 %}
+            {% set num_cells = 10 %} // Here we specify how many cells the battery has.
             {% set active = states('sensor.bms_balancing_cells').split(',') | map('trim') | map('int', 0) | list %}
             {% set ns = namespace(bits='') %}
             {% for i in range(num_cells, 0, -1) %}
